@@ -140,6 +140,21 @@ automatically, follow the local URL shown in the terminal.
 -   Deploy the app online
 -   Publish the Power BI dashboard and project documentation
 
+## Application Screenshots
+
+### Streamlit Dashboard Overview
+![Dashboard View 1](Screenshots/Dashboard View 1.png)
+
+### Job Market Analytics Charts
+![Dashboard View 2](Screenshots/Dashboard View 1.png)
+
+### Salary Prediction
+![Dashboard View 3](Screenshots/Dashboard View 1.png)
+
+## Project Repository
+[View the complete project on GitHub](https://github.com/Bhakti1613/Job-Market-Intelligence-Salary-Prediction)
+
+
 ## Author
 
 B.E. Information Technology Graduate \| Data Analytics & Machine
