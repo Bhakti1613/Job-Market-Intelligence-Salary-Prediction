@@ -142,17 +142,16 @@ automatically, follow the local URL shown in the terminal.
 
 ## Application Screenshots
 
+## Application Screenshots
+
 ### Streamlit Dashboard Overview
-![Dashboard View 1](Screenshots/Dashboard View 1.png)
+![Dashboard Overview](Screenshots/Dashboard%20View%201.png)
 
 ### Job Market Analytics Charts
-![Dashboard View 2](Screenshots/Dashboard View 1.png)
+![Analytics Charts](Screenshots/Dashboard%20View%202.png)
 
 ### Salary Prediction
-![Dashboard View 3](Screenshots/Dashboard View 1.png)
-
-## Project Repository
-[View the complete project on GitHub](https://github.com/Bhakti1613/Job-Market-Intelligence-Salary-Prediction)
+![Salary Prediction](Screenshots/Dashboard%20View%203.png)
 
 
 ## Author
